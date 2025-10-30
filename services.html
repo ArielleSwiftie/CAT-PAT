@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services - AMT Deliveries</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        .gradient-pink { background: linear-gradient(135deg, #FFB6C1 0%, #FF69B4 50%, #C71585 100%); }
+        .gradient-text { background: linear-gradient(135deg, #FF69B4 0%, #C71585 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .hover-scale { transition: transform 0.3s ease; }
+        .hover-scale:hover { transform: scale(1.05); }
+        .service-card { transition: all 0.3s ease; }
+        .service-card:hover { box-shadow: 0 20px 40px rgba(255, 105, 180, 0.3); }
+    </style>
+</head>
+<body class="bg-pink-50">
+    <!-- Navigation (same as home) -->
+    <nav class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center">
+                    <div class="flex items-center space-x-3">
+                        <svg class="w-10 h-10" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="50" cy="50" r="45" fill="#FF69B4"/>
+                            <path d="M30 50 L45 35 L55 45 L70 30" stroke="white" stroke-width="4" fill="none" stroke-linecap="round"/>
+                            <circle cx="45" cy="35" r="3" fill="white"/>
+                            <circle cx="55" cy="45" r="3" fill="white"/>
+                            <circle cx="70" cy="30" r="3" fill="white"/>
+                            <text x="50" y="75" text-anchor="middle" fill="white" font-size="12" font-weight="bold">A&A</text>
+                        </svg>
+                        <span class="text-2xl font-bold gradient-text">AMT Deliveries</span>
+                    </div>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="index.html" class="text-gray-600 hover:text-pink-600 transition">Home</a>
+                    <a href="services.html" class="text-pink-600 font-semibold hover:text-pink-800 transition">Research</a>
+                    <a href="technology.html" class="text-gray-600 hover:text-pink-600 transition">Technology</a>
+                    <a href="about.html" class="text-gray-600 hover:text-pink-600 transition">About</a>
+                </div>
+                <button class="bg-pink-500 text-white px-6 py-2 rounded-full hover:bg-pink-600 transition">
+                    Get Started
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="gradient-pink py-20">
+        <div class="container mx-auto px-6 text-center">
+            <h1 class="text-5xl font-bold text-white mb-6">Our Smart Delivery Services</h1>
+            <p class="text-xl text-white opacity-90">Leveraging technology to deliver excellence</p>
+        </div>
+    </section>
+
+    <!-- Services Grid -->
+    <section class="py-20">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg service-card">
+                    <img src="images/Pie.jpeg" alt="Main uses of delivery services" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="bg-pink-200 w-12 h-12 rounded-full flex items-center justify-center mb-4">
+                            <i class="fas fa-bolt text-pink-600 text-xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-semibold mb-3">Main uses of delivery technology</h3>
+                        <p class="text-gray-600 mb-4">Main uses for delivrey technology</p>
+                        <ul class="space-y-2 text-sm text-gray-500 mb-6">
+                            <li><i class="fas fa-check text-pink-500 mr-2"></i>most commonly used for food delivery</li>
+                            <li><i class="fas fa-check text-pink-500 mr-2"></i>2nd highest useage or purchasing clothing</li>
+                            <li><i class="fas fa-check text-pink-500 mr-2"></i>Least usage to puchase accessories</li>
+                        </ul>
+                        <button class="w-full bg-pink-500 text-white py-2 rounded-lg hover:bg-pink-600 transition">
+                             <a href= "https://www.sciencedirect.com/science/article/pii/S2211335524001815" target="_blank">Learn more</a>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg service-card">
+                    <img src="images/Preferance.jpeg" alt="Preferances" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="bg-pink-300 w-12 h-12 rounded-full flex items-center justify-center mb-4">
+                            <i class="fas fa-moon text-pink-600 text-xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-semibold mb-3">Prefereances</h3>
+                        <p class="text-gray-600 mb-4">Most common preferances between using websites and apps for delivery services.</p>
+                        <ul class="space-y-2 text-sm text-gray-500 mb-6">
+                            <li><i class="fas fa-check text-pink-500 mr-2"></i>Most prefer mobile apps.</li>
+                            <li><i class="fas fa-check text-pink-500 mr-2"></i>Some don't mind either</li>
+                            <li><i class="fas fa-check text-pink-500 mr-2"></i>Few prefer only websites</li>
+                        </ul>
+                        <button class="w-full bg-pink-500 text-white py-2 rounded-lg hover:bg-pink-600 transition">
+                            <a href= "https://www.bryj.ai/mobile-apps-vs-websites-the-consumer-preference-revolution/" target="_blank">Learn more</a>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg service-card">
+                    <img src="images/Quality.jpeg" alt="Value of Quality" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="bg-pink-400 w-12 h-12 rounded-full flex items-center justify-center mb-4">
+                            <i class="fas fa-globe text-pink-600 text-xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-semibold mb-3">Value of Quality</h3>
+                        <p class="text-gray-600 mb-4">The value of quality items.</p>
+                        <ul class="space-y-2 text-sm text-gray-500 mb-6">
+                            <li><i class="fas fa-check text-pink-500 mr-2"></i>Women most commonly value quality</li>
+                            <li><i class="fas fa-check text-pink-500 mr-2"></i>Men rarely value quality</li>
+                            <li><i class="fas fa-check text-pink-500 mr-2"></i>A different value for quality between genders </li>
+                        </ul>
+                        <button class="w-full bg-pink-500 text-white py-2 rounded-lg hover:bg-pink-600 transition">
+                            <a href= "https://www.sciencedirect.com/science/article/abs/pii/S0148296311004140#:~:text=These%20differences%20might%20result%20from%20a%20higher,and%20wristwatches)%20in%20the%20Western%20culture%20show" target="_blank">Learn more</a>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg service-card">
+                    <img src="images/drone.jpeg" alt="Use of drone technology" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="bg-pink-500 w-12 h-12 rounded-full flex items-center justify-center mb-4">
+                            <i class="fas fa-boxes text-white text-xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-semibold mb-3">Use of drone technology</h3>
+                        <p class="text-gray-600 mb-4">Quick, eco-friendly deliveriesp>
+                        <ul class="space-y-2 text-sm text-gray-500 mb-6">
+                            <li><i class="fas fa-check text-pink-500 mr-2"></i>Cost effective deliveries.</li>
+                            <li><i class="fas fa-check text-pink-500 mr-2"></i>Direct delivery.</li>
+                            <li><i class="fas fa-check text-pink-500 mr-2"></i>Sustainable and environmently friendly.</li>
+                        </ul>
+                        <button class="w-full bg-pink-500 text-white py-2 rounded-lg hover:bg-pink-600 transition">
+                            <a href= "https://builtin.com/articles/drone-delivery" target="_blank">Learn more</a>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Service 5 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg service-card">
+                    <img src="data:image/jpeg;base64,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" alt="Medical Delivery" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="bg-pink-600 w-12 h-12 rounded-full flex items-center justify-center mb-4">
+                            <i class="fas fa-heartbeat text-white text-xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-semibold mb-3">Last mile delivery</h3>
+                        <p class="text-gray-600 mb-4">Effeciant routes adjusted for traffic and new deliveries.</p>
+                        <ul class="space-y-2 text-sm text-gray-500 mb-6">
+                            <li><i class="fas fa-check text-pink-500 mr-2"></i>Final leg of delivery from local hub to customer.</li>
+                            <li><i class="fas fa-check text-pink-500 mr-2"></i>Reduced costs and real time tracking.</li>
+                            <li><i class="fas fa-check text-pink-500 mr-2"></i>Promoting sustainability.</li>
+                        </ul>
+                        <button class="w-full bg-pink-500 text-white py-2 rounded-lg hover:bg-pink-600 transition">
+                            <a href= "https://dovetail.co.za/a-closer-look-at-last-mile-delivery-technology/" target="_blank">Learn more</a>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Service 6 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg service-card">
+                    <img src="images/GPS.jpeg" alt="GPS Tracking Technology" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="bg-pink-700 w-12 h-12 rounded-full flex items-center justify-center mb-4">
+                            <i class="fas fa-sync text-white text-xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-semibold mb-3">GPS Tracking Technology</h3>
+                        <p class="text-gray-600 mb-4">Tracking your deivery duing dispersal.</p>
+                        <ul class="space-y-2 text-sm text-gray-500 mb-6">
+                            <li><i class="fas fa-check text-pink-500 mr-2"></i>Notifications on delivery</li>
+                            <li><i class="fas fa-check text-pink-500 mr-2"></i>Witness real time hand off</li>
+                            <li><i class="fas fa-check text-pink-500 mr-2"></i>Watch you parcels pogress</li>
+                        </ul>
+                        <button class="w-full bg-pink-500 text-white py-2 rounded-lg hover:bg-pink-600 transition">
+                            <a href= "https://www.digitalmatter.com/blog/gps-package-tracking" target="_blank">Learn more</a>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="bg-pink-100 py-20">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">How It Works</h2>
+                <p class="text-lg text-gray-600">Simple steps to get your packages delivered</p>
+            </div>
+            <div class="grid md:grid-cols-4 gap-8">
+                <div class="text-center">
+                    <div class="bg-white w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-4 shadow-lg">
+                        <span class="text-2xl font-bold text-pink-600">1</span>
+                    </div>
+                    <h3 class="font-semibold mb-2">Book Online</h3>
+                    <p class="text-gray-600 text-sm">Schedule your delivery through our app or website</p>
+                </div>
+                <div class="text-center">
+                    <div class="bg-white w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-4 shadow-lg">
+                        <span class="text-2xl font-bold text-pink-600">2</span>
+                    </div>
+                    <h3 class="font-semibold mb-2">Smart Pickup</h3>
+                    <p class="text-gray-600 text-sm">Our AI-optimized driver picks up your package</p>
+                </div>
+                <div class="text-center">
+                    <div class="bg-white w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-4 shadow-lg">
+                        <span class="text-2xl font-bold text-pink-600">3</span>
+                    </div>
+                    <h3 class="font-semibold mb-2">Track Live</h3>
+                    <p class="text-gray-600 text-sm">Monitor your package in real-time</p>
+                </div>
+                <div class="text-center">
+                    <div class="bg-white w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-4 shadow-lg">
+                        <span class="text-2xl font-bold text-pink-600">4</span>
+                    </div>
+                    <h3 class="font-semibold mb-2">Delivered</h3>
+                    <p class="text-gray-600 text-sm">Receive confirmation and delivery proof</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="gradient-pink py-20">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-4xl font-bold text-white mb-6">Ready to Ship?</h2>
+            <p class="text-xl text-white mb-8">Get instant quotes and start shipping in minutes</p>
+            <button class="bg-white text-pink-600 px-8 py-3 rounded-full font-semibold hover:shadow-lg transition">
+                Get a Quote Now
+            </button>
+        </div>
+    </section>
+
+    <!-- Footer (same as home) -->
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center space-x-3 mb-4">
+                        <svg class="w-8 h-8" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="50" cy="50" r="45" fill="#FF69B4"/>
+                            <path d="M30 50 L45 35 L55 45 L70 30" stroke="white" stroke-width="4" fill="none" stroke-linecap="round"/>
+                            <circle cx="45" cy="35" r="3" fill="white"/>
+                            <circle cx="55" cy="45" r="3" fill="white"/>
+                            <circle cx="70" cy="30" r="3" fill="white"/>
+                            <text x="50" y="75" text-anchor="middle" fill="white" font-size="12" font-weight="bold">A&A</text>
+                        </svg>
+                        <span class="text-xl font-bold">AMT Deliveries</span>
+                    </div>
+                    <p class="text-gray-400">Revolutionizing delivery with smart technology.</p>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="services.html" class="hover:text-pink-400 transition">Services</a></li>
+                        <li><a href="technology.html" class="hover:text-pink-400 transition">Technology</a></li>
+                        <li><a href="about.html" class="hover:text-pink-400 transition">About Us</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Contact</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><i class="fas fa-phone mr-2"></i> +27 (065) 123-4567</li>
+                        <li><i class="fas fa-envelope mr-2"></i> info@amtdeliveries.com</li>
+                        <li><i class="fas fa-map-marker-alt mr-2"></i> 123 Tech Street, Johannesburg</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Follow Us</h4>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-pink-400 transition"><i class="fab fa-facebook text-2xl"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-pink-400 transition"><i class="fab fa-twitter text-2xl"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-pink-400 transition"><i class="fab fa-instagram text-2xl"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-pink-400 transition"><i class="fab fa-linkedin text-2xl"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2025 AMT Deliveries. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

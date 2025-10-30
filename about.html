@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - AMT Deliveries</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        .gradient-pink { background: linear-gradient(135deg, #FFB6C1 0%, #FF69B4 50%, #C71585 100%); }
+        .gradient-text { background: linear-gradient(135deg, #FF69B4 0%, #C71585 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .team-card { transition: all 0.3s ease; }
+        .team-card:hover { transform: translateY(-5px); box-shadow: 0 15px 30px rgba(255, 105, 180, 0.3); }
+        .contact-form input:focus, .contact-form textarea:focus { outline: none; border-color: #FF69B4; box-shadow: 0 0 0 3px rgba(255, 105, 180, 0.1); }
+    </style>
+</head>
+<body class="bg-pink-50">
+    <!-- Navigation (same as home) -->
+    <nav class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center">
+                    <div class="flex items-center space-x-3">
+                        <svg class="w-10 h-10" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="50" cy="50" r="45" fill="#FF69B4"/>
+                            <path d="M30 50 L45 35 L55 45 L70 30" stroke="white" stroke-width="4" fill="none" stroke-linecap="round"/>
+                            <circle cx="45" cy="35" r="3" fill="white"/>
+                            <circle cx="55" cy="45" r="3" fill="white"/>
+                            <circle cx="70" cy="30" r="3" fill="white"/>
+                            <text x="50" y="75" text-anchor="middle" fill="white" font-size="12" font-weight="bold">AMT</text>
+                        </svg>
+                        <span class="text-2xl font-bold gradient-text">AMT Deliveries</span>
+                    </div>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="index.html" class="text-gray-600 hover:text-pink-600 transition">Home</a>
+                    <a href="services.html" class="text-gray-600 hover:text-pink-600 transition">Research</a>
+                    <a href="technology.html" class="text-gray-600 hover:text-pink-600 transition">Technology</a>
+                    <a href="about.html" class="text-pink-600 font-semibold hover:text-pink-800 transition">About</a>
+                </div>
+                <button class="bg-pink-500 text-white px-6 py-2 rounded-full hover:bg-pink-600 transition">
+                    Get Started
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="gradient-pink py-20">
+        <div class="container mx-auto px-6 text-center">
+            <h1 class="text-5xl font-bold text-white mb-6">About AMT Deliveries</h1>
+            <p class="text-xl text-white opacity-90">Pioneering the future of logistics through innovation and technology</p>
+        </div>
+    </section>
+
+    <!-- Our Story Section -->
+    <section class="py-20">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-4xl font-bold text-gray-800 mb-6">Our Story</h2>
+                    <p class="text-lg text-gray-600 mb-6">
+                        Founded in 2025 by tech enthuiasts,entrepreneurs and best friends Arielle, Munangiwa and Tashrieq, AMT Deliveries was born from a simple vision: to make delivery faster, smarter, and more sustainable through technology.
+                    </p>
+                    <p class="text-lg text-gray-600 mb-6">
+                        What started as a small startup has grown into a leading logistics technology company, serving thousands of businesses across the globe. Our commitment to innovation has led us to develop some of the most advanced delivery technologies in the industry.
+                    </p>
+                    <div class="flex space-x-8">
+                        <div>
+                            <div class="text-3xl font-bold text-pink-600">2025</div>
+                            <div class="text-gray-600">Founded</div>
+                        </div>
+                        <div>
+                            <div class="text-3xl font-bold text-pink-600">500+</div>
+                            <div class="text-gray-600">Team Members</div>
+                        </div>
+                        <div>
+                            <div class="text-3xl font-bold text-pink-600">50+</div>
+                            <div class="text-gray-600">Countries</div>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <img src="images/logo.jpeg" alt="Our Office" class="rounded-2xl shadow-2xl">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission & Values -->
+    <section class="bg-pink-100 py-20">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Our Mission & Values</h2>
+                <p class="text-lg text-gray-600">What drives us every day</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-2xl shadow-lg text-center">
+                    <div class="bg-pink-200 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-bullseye text-pink-600 text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4">Mission</h3>
+                    <p class="text-gray-600">To revolutionize logistics through innovative technology, making delivery faster, more efficient, and sustainable for businesses worldwide.</p>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-lg text-center">
+                    <div class="bg-pink-300 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-eye text-pink-600 text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4">Vision</h3>
+                    <p class="text-gray-600">To be the world's most trusted and technologically advanced delivery network, connecting businesses and customers seamlessly.</p>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-lg text-center">
+                    <div class="bg-pink-400 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-heart text-pink-600 text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4">Values</h3>
+                    <p class="text-gray-600">Innovation, Reliability, Sustainability, Customer-Centricity, and Excellence in everything we do.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="py-20">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Meet Our Leadership</h2>
+                <p class="text-lg text-gray-600">The minds behind our innovation</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg team-card">
+                    <img src="https://images.unsplash.com/photo-1462823985959-022de68638a2?q=80&w=1332&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Arielle" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-1">Arielle</h3>
+                        <p class="text-pink-600 mb-4">CEO & Co-Founder</p>
+                        <p class="text-gray-600 text-sm">tech Fanatic wit former executive experience </p>
+                        <div class="flex space-x-3 mt-4">
+                            <a href="#" class="text-gray-400 hover:text-pink-600"><i class="fab fa-linkedin"></i></a>
+                            <a href="#" class="text-gray-400 hover:text-pink-600"><i class="fab fa-instagram"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg team-card">
+                    <img src="data:image/jpeg;base64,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" alt="Munangiwa" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-1">Munangiwa</h3>
+                        <p class="text-pink-600 mb-4">CTO & Co-Founder</p>
+                        <p class="text-gray-600 text-sm">AI and machine learning expert, passionate about building scalable tech solutions.</p>
+                        <div class="flex space-x-3 mt-4">
+                            <a href="#" class="text-gray-400 hover:text-pink-600"><i class="fab fa-linkedin"></i></a>
+                            <a href="#" class="text-gray-400 hover:text-pink-600"><i class="fab fa-instagram"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg team-card">
+                    <img src="https://i.pinimg.com/1200x/03/95/d7/0395d7f0f47c6a6079f4dd7210e5fb74.jpg" alt="Tashrieq" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-1">Tashrieq</h3>
+                        <p class="text-pink-600 mb-4">COO and marketing director</p>
+                        <p class="text-gray-600 text-sm">Operations specialist with extensive experience in scaling ogistics and business marketing.</p>
+                        <div class="flex space-x-3 mt-4">
+                            <a href="#" class="text-gray-400 hover:text-pink-600"><i class="fab fa-linkedin"></i></a>
+                            <a href="#" class="text-gray-400 hover:text-pink-600"><i class="fab fa-instagram"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="bg-pink-100 py-20">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Get In Touch</h2>
+                <p class="text-lg text-gray-600">We'd love to hear from you</p>
+            </div>
+            <div class="grid md:grid-cols-2 gap-12">
+                <div>
+                    <form class="contact-form space-y-6">
+                        <div>
+                            <label class="block text-gray-700 font-semibold mb-2">Name</label>
+                            <input type="text" class="w-full px-4 py-3 rounded-lg border border-gray-300 transition" placeholder="Your Name">
+                        </div>
+                        <div>
+                            <label class="block text-gray-700 font-semibold mb-2">Email</label>
+                            <input type="email" class="w-full px-4 py-3 rounded-lg border border-gray-300 transition" placeholder="your@email.com">
+                        </div>
+                        <div>
+                            <label class="block text-gray-700 font-semibold mb-2">Subject</label>
+                            <input type="text" class="w-full px-4 py-3 rounded-lg border border-gray-300 transition" placeholder="How can we help?">
+                        </div>
+                        <div>
+                            <label class="block text-gray-700 font-semibold mb-2">Message</label>
+                            <textarea rows="4" class="w-full px-4 py-3 rounded-lg border border-gray-300 transition" placeholder="Your message..."></textarea>
+                        </div>
+                        <button type="submit" class="w-full gradient-pink text-white py-3 rounded-lg font-semibold hover:shadow-lg transition">
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+                <div class="space-y-8">
+                    <div class="bg-white p-6 rounded-2xl shadow-lg">
+                        <h3 class="text-xl font-semibold mb-4">Contact Information</h3>
+                        <div class="space-y-4">
+                            <div class="flex items-center">
+                                <i class="fas fa-map-marker-alt text-pink-600 text-xl w-8"></i>
+                                <div>
+                                    <p class="font-semibold">Headquarters</p>
+                                    <p class="text-gray-600">123 Tech Street, Sandton ,Johannesburg 2021</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center">
+                                <i class="fas fa-phone text-pink-600 text-xl w-8"></i>
+                                <div>
+                                    <p class="font-semibold">Phone</p>
+                                    <p class="text-gray-600">+27 (065) 123-4567</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center">
+                                <i class="fas fa-envelope text-pink-600 text-xl w-8"></i>
+                                <div>
+                                    <p class="font-semibold">Email</p>
+                                    <p class="text-gray-600">info@amtdeliveries.com</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center">
+                                <i class="fas fa-clock text-pink-600 text-xl w-8"></i>
+                                <div>
+                                    <p class="font-semibold">Business Hours</p>
+                                    <p class="text-gray-600">Monday - Friday: 9AM - 6PM SAT</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-white p-6 rounded-2xl shadow-lg">
+                        <h3 class="text-xl font-semibold mb-4">Follow Us</h3>
+                        <div class="flex space-x-4">
+                            <a href="#" class="bg-pink-100 w-12 h-12 rounded-full flex items-center justify-center text-pink-600 hover:bg-pink-200 transition">
+                                <i class="fab fa-facebook text-xl"></i>
+                            </a>
+                            <a href="#" class="bg-pink-100 w-12 h-12 rounded-full flex items-center justify-center text-pink-600 hover:bg-pink-200 transition">
+                                <i class="fab fa-twitter text-xl"></i>
+                            </a>
+                            <a href="#" class="bg-pink-100 w-12 h-12 rounded-full flex items-center justify-center text-pink-600 hover:bg-pink-200 transition">
+                                <i class="fab fa-instagram text-xl"></i>
+                            </a>
+                            <a href="#" class="bg-pink-100 w-12 h-12 rounded-full flex items-center justify-center text-pink-600 hover:bg-pink-200 transition">
+                                <i class="fab fa-linkedin text-xl"></i>
+                            </a>
+                            <a href="#" class="bg-pink-100 w-12 h-12 rounded-full flex items-center justify-center text-pink-600 hover:bg-pink-200 transition">
+                                <i class="fab fa-youtube text-xl"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="py-20">
+        <div class="container mx-auto px-6">
+            <div class="bg-white rounded-2xl shadow-lg overflow-hidden">
+                <div class="h-96 bg-gray-200 flex items-center justify-center">
+                    <div class="text-center">
+                        <i class="fas fa-map-marked-alt text-6xl text-pink-400 mb-4"></i>
+                        <p class="text-gray-600">Interactive Map View</p>
+                        <p class="text-sm text-gray-500">Our global delivery network coverage</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="gradient-pink py-20">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-4xl font-bold text-white mb-6">Ready to Transform Your Logistics?</h2>
+            <p class="text-xl text-white mb-8">Join thousands of businesses already using our platform</p>
+            <button class="bg-white text-pink-600 px-8 py-3 rounded-full font-semibold hover:shadow-lg transition">
+                Start Your Journey
+            </button>
+        </div>
+    </section>
+
+    <!-- Footer (same as home) -->
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center space-x-3 mb-4">
+                        <svg class="w-8 h-8" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="50" cy="50" r="45" fill="#FF69B4"/>
+                            <path d="M30 50 L45 35 L55 45 L70 30" stroke="white" stroke-width="4" fill="none" stroke-linecap="round"/>
+                            <circle cx="45" cy="35" r="3" fill="white"/>
+                            <circle cx="55" cy="45" r="3" fill="white"/>
+                            <circle cx="70" cy="30" r="3" fill="white"/>
+                            <text x="50" y="75" text-anchor="middle" fill="white" font-size="12" font-weight="bold">AMT</text>
+                        </svg>
+                        <span class="text-xl font-bold">AMT Deliveries</span>
+                    </div>
+                    <p class="text-gray-400">Revolutionizing delivery with smart technology.</p>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="services.html" class="hover:text-pink-400 transition">Services</a></li>
+                        <li><a href="technology.html" class="hover:text-pink-400 transition">Technology</a></li>
+                        <li><a href="about.html" class="hover:text-pink-400 transition">About Us</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Contact</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><i class="fas fa-phone mr-2"></i> +27 (065) 123-4567</li>
+                        <li><i class="fas fa-envelope mr-2"></i> info@amtdeliveries.com</li>
+                        <li><i class="fas fa-map-marker-alt mr-2"></i> 123 Tech Street, Johannesburg</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Follow Us</h4>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-pink-400 transition"><i class="fab fa-facebook text-2xl"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-pink-400 transition"><i class="fab fa-twitter text-2xl"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-pink-400 transition"><i class="fab fa-instagram text-2xl"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-pink-400 transition"><i class="fab fa-linkedin text-2xl"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2025 AMT Deliveries. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

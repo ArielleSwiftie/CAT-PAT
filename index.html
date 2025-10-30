@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AMT Deliveries - Revolutionizing Delivery with Technology</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        .gradient-pink { background: linear-gradient(135deg, #FFB6C1 0%, #FF69B4 50%, #C71585 100%); }
+        .gradient-text { background: linear-gradient(135deg, #FF69B4 0%, #C71585 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .hover-scale { transition: transform 0.3s ease; }
+        .hover-scale:hover { transform: scale(1.05); }
+        .floating { animation: float 3s ease-in-out infinite; }
+        @keyframes float { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-10px); } }
+    </style>
+</head>
+<body class="bg-pink-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center">
+                    <!-- Logo -->
+                    <div class="flex items-center space-x-3">
+                        <svg class="w-10 h-10" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="50" cy="50" r="45" fill="#FF69B4"/>
+                            <path d="M30 50 L45 35 L55 45 L70 30" stroke="white" stroke-width="4" fill="none" stroke-linecap="round"/>
+                            <circle cx="45" cy="35" r="3" fill="white"/>
+                            <circle cx="55" cy="45" r="3" fill="white"/>
+                            <circle cx="70" cy="30" r="3" fill="white"/>
+                            <text x="50" y="75" text-anchor="middle" fill="white" font-size="12" font-weight="bold">A&A</text>
+                        </svg>
+                        <span class="text-2xl font-bold gradient-text">AMT Deliveries</span>
+                    </div>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="index.html" class="text-pink-600 font-semibold hover:text-pink-800 transition">Home</a>
+                    <a href="services.html" class="text-gray-600 hover:text-pink-600 transition">Research</a>
+                    <a href="technology.html" class="text-gray-600 hover:text-pink-600 transition">Technology</a>
+                    <a href="about.html" class="text-gray-600 hover:text-pink-600 transition">About</a>
+                </div>
+                <button class="bg-pink-500 text-white px-6 py-2 rounded-full hover:bg-pink-600 transition">
+                    Get Started
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative overflow-hidden">
+        <div class="container mx-auto px-6 py-20">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h1 class="text-5xl font-bold text-gray-800 mb-6">
+                        Revolutionizing Delivery with <span class="gradient-text">Smart Technology</span>
+                    </h1>
+                    <p class="text-lg text-gray-600 mb-8">
+                        Experience the future of logistics with AMT Deliveries. We combine cutting-edge technology with reliable service to deliver your packages faster, safer, and smarter than ever before.
+                    </p>
+                    <div class="flex space-x-4">
+                        <button class="gradient-pink text-white px-8 py-3 rounded-full hover:shadow-lg transition">
+                            Start Delivering
+                        </button>
+                        <button class="border-2 border-pink-500 text-pink-600 px-8 py-3 rounded-full hover:bg-pink-50 transition">
+                            Learn More
+                        </button>
+                    </div>
+                </div>
+                <div class="relative">
+                    <img src="https://picsum.photos/seed/deliverytech/600/400" alt="Delivery Technology" class="rounded-2xl shadow-2xl floating">
+                    <div class="absolute -bottom-6 -left-6 bg-pink-400 p-4 rounded-xl shadow-lg">
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-rocket text-white text-2xl"></i>
+                            <span class="text-white font-semibold">30% Faster</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="bg-pink-100 py-16">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+                <div class="text-center">
+                    <div class="text-4xl font-bold text-pink-600 mb-2">100K+</div>
+                    <div class="text-gray-600">Deliveries Completed</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-4xl font-bold text-pink-600 mb-2">99.8%</div>
+                    <div class="text-gray-600">On-Time Rate</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-4xl font-bold text-pink-600 mb-2">24/7</div>
+                    <div class="text-gray-600">Customer Support</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-4xl font-bold text-pink-600 mb-2">10+</div>
+                    <div class="text-gray-600">Cities Covered In South Africa</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="py-20">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Why Choose AMT Deliveries?</h2>
+                <p class="text-lg text-gray-600">We're not just another delivery service. We're your technology partner in logistics. We use modern, eco-friendly and sustainable technology to deliver your goods .</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-2xl shadow-lg hover-scale">
+                    <div class="bg-pink-200 w-16 h-16 rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-microchip text-pink-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4">AI-Powered Routing</h3>
+                    <p class="text-gray-600">Our intelligent algorithms calculate the most efficient routes in real-time, reducing delivery times by up to 40%.</p>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-lg hover-scale">
+                    <div class="bg-pink-300 w-16 h-16 rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-map-marked-alt text-pink-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4">Real-Time Tracking</h3>
+                    <p class="text-gray-600">Track your packages in real-time with our advanced GPS technology and receive instant notifications.</p>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-lg hover-scale">
+                    <div class="bg-pink-400 w-16 h-16 rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-shield-alt text-pink-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4">Secure & Insured</h3>
+                    <p class="text-gray-600">Every delivery is fully insured and monitored with our state-of-the-art security systems.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="gradient-pink py-20">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-4xl font-bold text-white mb-6">Ready to Experience the Future?</h2>
+            <p class="text-xl text-white mb-8">Join thousands of businesses that trust AMT Deliveries for their logistics needs.</p>
+            <button class="bg-white text-pink-600 px-8 py-3 rounded-full font-semibold hover:shadow-lg transition">
+                Get Started Today
+            </button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center space-x-3 mb-4">
+                        <svg class="w-8 h-8" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="50" cy="50" r="45" fill="#FF69B4"/>
+                            <path d="M30 50 L45 35 L55 45 L70 30" stroke="white" stroke-width="4" fill="none" stroke-linecap="round"/>
+                            <circle cx="45" cy="35" r="3" fill="white"/>
+                            <circle cx="55" cy="45" r="3" fill="white"/>
+                            <circle cx="70" cy="30" r="3" fill="white"/>
+                            <text x="50" y="75" text-anchor="middle" fill="white" font-size="12" font-weight="bold">A&A</text>
+                        </svg>
+                        <span class="text-xl font-bold">AMT Deliveries</span>
+                    </div>
+                    <p class="text-gray-400">Revolutionizing delivery with smart technology.</p>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="services.html" class="hover:text-pink-400 transition">Research</a></li>
+                        <li><a href="technology.html" class="hover:text-pink-400 transition">Technology</a></li>
+                        <li><a href="about.html" class="hover:text-pink-400 transition">About Us</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Contact</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><i class="fas fa-phone mr-2"></i> +27 (065) 123-4567</li>
+                        <li><i class="fas fa-envelope mr-2"></i> info@amtdeliveries.com</li>
+                        <li><i class="fas fa-map-marker-alt mr-2"></i> 123 Tech Street, Johannesburg</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Follow Us</h4>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-pink-400 transition"><i class="fab fa-facebook text-2xl"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-pink-400 transition"><i class="fab fa-twitter text-2xl"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-pink-400 transition"><i class="fab fa-instagram text-2xl"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-pink-400 transition"><i class="fab fa-linkedin text-2xl"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2025 AMT Deliveries. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

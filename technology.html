@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Technology - AMT Deliveries</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        .gradient-pink { background: linear-gradient(135deg, #FFB6C1 0%, #FF69B4 50%, #C71585 100%); }
+        .gradient-text { background: linear-gradient(135deg, #FF69B4 0%, #C71585 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .tech-card { transition: all 0.3s ease; }
+        .tech-card:hover { transform: translateY(-10px); box-shadow: 0 20px 40px rgba(255, 105, 180, 0.3); }
+        .pulse { animation: pulse 2s infinite; }
+        @keyframes pulse { 0% { transform: scale(1); } 50% { transform: scale(1.05); } 100% { transform: scale(1); } }
+    </style>
+</head>
+<body class="bg-pink-50">
+    <!-- Navigation (same as home) -->
+    <nav class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center">
+                    <div class="flex items-center space-x-3">
+                        <svg class="w-10 h-10" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="50" cy="50" r="45" fill="#FF69B4"/>
+                            <path d="M30 50 L45 35 L55 45 L70 30" stroke="white" stroke-width="4" fill="none" stroke-linecap="round"/>
+                            <circle cx="45" cy="35" r="3" fill="white"/>
+                            <circle cx="55" cy="45" r="3" fill="white"/>
+                            <circle cx="70" cy="30" r="3" fill="white"/>
+                            <text x="50" y="75" text-anchor="middle" fill="white" font-size="12" font-weight="bold">A&A</text>
+                        </svg>
+                        <span class="text-2xl font-bold gradient-text">AMT Deliveries</span>
+                    </div>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="index.html" class="text-gray-600 hover:text-pink-600 transition">Home</a>
+                    <a href="services.html" class="text-gray-600 hover:text-pink-600 transition">Research</a>
+                    <a href="technology.html" class="text-pink-600 font-semibold hover:text-pink-800 transition">Technology</a>
+                    <a href="about.html" class="text-gray-600 hover:text-pink-600 transition">About</a>
+                </div>
+                <button class="bg-pink-500 text-white px-6 py-2 rounded-full hover:bg-pink-600 transition">
+                    Get Started
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative overflow-hidden">
+        <div class="absolute inset-0 gradient-pink opacity-10"></div>
+        <div class="container mx-auto px-6 py-20 relative">
+            <div class="text-center">
+                <h1 class="text-5xl font-bold text-gray-800 mb-6">
+                    Powering the Future of <span class="gradient-text">Delivery</span>
+                </h1>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Our cutting-edge technology stack combines AI, IoT, and advanced logistics to create the most efficient delivery network in the industry.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tech Stack Section -->
+    <section class="py-20">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- AI & Machine Learning -->
+                <div class="bg-white rounded-2xl p-8 shadow-lg tech-card">
+                    <div class="bg-pink-200 w-16 h-16 rounded-full flex items-center justify-center mb-6 pulse">
+                        <i class="fas fa-brain text-pink-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-4">AI & Machine Learning</h3>
+                    <p class="text-gray-600 mb-4">
+                        Our proprietary AI algorithms analyze millions of data points to optimize routes, predict delivery times, and prevent delays before they happen.
+                    </p>
+                    <ul class="space-y-2 text-sm">
+                        <li class="flex items-center"><i class="fas fa-check-circle text-pink-500 mr-2"></i> Predictive ETA calculations</li>
+                        <li class="flex items-center"><i class="fas fa-check-circle text-pink-500 mr-2"></i> Dynamic route optimization</li>
+                        <li class="flex items-center"><i class="fas fa-check-circle text-pink-500 mr-2"></i> Demand forecasting</li>
+                    </ul>
+                </div>
+
+                <!-- IoT & Smart Devices -->
+                <div class="bg-white rounded-2xl p-8 shadow-lg tech-card">
+                    <div class="bg-pink-300 w-16 h-16 rounded-full flex items-center justify-center mb-6 pulse">
+                        <i class="fas fa-network-wired text-pink-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-4">IoT & Smart Devices</h3>
+                    <p class="text-gray-600 mb-4">
+                        Connected devices throughout our network provide real-time data on package conditions, vehicle performance, and environmental factors.
+                    </p>
+                    <ul class="space-y-2 text-sm">
+                        <li class="flex items-center"><i class="fas fa-check-circle text-pink-500 mr-2"></i> Temperature monitoring</li>
+                        <li class="flex items-center"><i class="fas fa-check-circle text-pink-500 mr-2"></i> Shock & vibration sensors</li>
+                        <li class="flex items-center"><i class="fas fa-check-circle text-pink-500 mr-2"></i> Real-time vehicle diagnostics</li>
+                    </ul>
+                </div>
+
+                <!-- Blockchain Security -->
+                <div class="bg-white rounded-2xl p-8 shadow-lg tech-card">
+                    <div class="bg-pink-400 w-16 h-16 rounded-full flex items-center justify-center mb-6 pulse">
+                        <i class="fas fa-link text-pink-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-4">Blockchain Security</h3>
+                    <p class="text-gray-600 mb-4">
+                        Immutable ledger technology ensures complete transparency and security for every package in our system.
+                    </p>
+                    <ul class="space-y-2 text-sm">
+                        <li class="flex items-center"><i class="fas fa-check-circle text-pink-500 mr-2"></i> Tamper-proof delivery records</li>
+                        <li class="flex items-center"><i class="fas fa-check-circle text-pink-500 mr-2"></i> Smart contract automation</li>
+                        <li class="flex items-center"><i class="fas fa-check-circle text-pink-500 mr-2"></i> Enhanced supply chain visibility</li>
+                    </ul>
+                </div>
+
+                <!-- Autonomous Vehicles -->
+                <div class="bg-white rounded-2xl p-8 shadow-lg tech-card">
+                    <div class="bg-pink-500 w-16 h-16 rounded-full flex items-center justify-center mb-6 pulse">
+                        <i class="fas fa-robot text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-4">Autonomous Vehicles</h3>
+                    <p class="text-gray-600 mb-4">
+                        Our fleet includes self-driving delivery vehicles and drones for last-mile delivery in urban areas.
+                    </p>
+                    <ul class="space-y-2 text-sm">
+                        <li class="flex items-center"><i class="fas fa-check-circle text-pink-500 mr-2"></i> Self-driving delivery vans</li>
+                        <li class="flex items-center"><i class="fas fa-check-circle text-pink-500 mr-2"></i> Drone delivery network</li>
+                        <li class="flex items-center"><i class="fas fa-check-circle text-pink-500 mr-2"></i> 24/7 autonomous operations</li>
+                    </ul>
+                </div>
+
+                <!-- Cloud Infrastructure -->
+                <div class="bg-white rounded-2xl p-8 shadow-lg tech-card">
+                    <div class="bg-pink-600 w-16 h-16 rounded-full flex items-center justify-center mb-6 pulse">
+                        <i class="fas fa-cloud text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-4">Cloud Infrastructure</h3>
+                    <p class="text-gray-600 mb-4">
+                        Scalable cloud computing power ensures our systems can handle millions of deliveries simultaneously.
+                    </p>
+                    <ul class="space-y-2 text-sm">
+                        <li class="flex items-center"><i class="fas fa-check-circle text-pink-500 mr-2"></i> Multi-region deployment</li>
+                        <li class="flex items-center"><i class="fas fa-check-circle text-pink-500 mr-2"></i> Auto-scaling architecture</li>
+                        <li class="flex items-center"><i class="fas fa-check-circle text-pink-500 mr-2"></i> 99.99% uptime guarantee</li>
+                    </ul>
+                </div>
+
+                <!-- Mobile & API -->
+                <div class="bg-white rounded-2xl p-8 shadow-lg tech-card">
+                    <div class="bg-pink-700 w-16 h-16 rounded-full flex items-center justify-center mb-6 pulse">
+                        <i class="fas fa-mobile-alt text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-4">Mobile & API Platform</h3>
+                    <p class="text-gray-600 mb-4">
+                        Seamless integration with your existing systems through our robust API and intuitive mobile applications.
+                    </p>
+                    <ul class="space-y-2 text-sm">
+                        <li class="flex items-center"><i class="fas fa-check-circle text-pink-500 mr-2"></i> RESTful API integration</li>
+                        <li class="flex items-center"><i class="fas fa-check-circle text-pink-500 mr-2"></i> Native mobile apps</li>
+                        <li class="flex items-center"><i class="fas fa-check-circle text-pink-500 mr-2"></i> Developer SDK</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Innovation Timeline -->
+    <section class="bg-pink-100 py-20">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Our Innovation Journey</h2>
+                <p class="text-lg text-gray-600">Constantly pushing the boundaries of delivery technology</p>
+            </div>
+            <div class="relative">
+                <div class="absolute left-1/2 transform -translate-x-1/2 w-1 h-full bg-pink-300"></div>
+                <div class="space-y-12">
+                    <div class="flex items-center">
+                        <div class="w-1/2 text-right pr-8">
+                            <h3 class="text-xl font-semibold">2024</h3>
+                            <p class="text-gray-600">Launch of AI-powered predictive routing system</p>
+                        </div>
+                        <div class="w-12 h-12 bg-pink-500 rounded-full flex items-center justify-center text-white font-bold z-10">
+                            1
+                        </div>
+                        <div class="w-1/2 pl-8">
+                            <img src="https://picsum.photos/seed/ai2024/200/150" alt="AI Routing" class="rounded-lg shadow-md">
+                        </div>
+                    </div>
+                    <div class="flex items-center">
+                        <div class="w-1/2 text-right pr-8">
+                            <img src="https://picsum.photos/seed/drone2023/200/150" alt="Drone Delivery" class="rounded-lg shadow-md">
+                        </div>
+                        <div class="w-12 h-12 bg-pink-600 rounded-full flex items-center justify-center text-white font-bold z-10">
+                            2
+                        </div>
+                        <div class="w-1/2 pl-8">
+                            <h3 class="text-xl font-semibold">2023</h3>
+                            <p class="text-gray-600">First commercial drone delivery network deployment</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center">
+                        <div class="w-1/2 text-right pr-8">
+                            <h3 class="text-xl font-semibold">2022</h3>
+                            <p class="text-gray-600">Blockchain integration for supply chain transparency</p>
+                        </div>
+                        <div class="w-12 h-12 bg-pink-700 rounded-full flex items-center justify-center text-white font-bold z-10">
+                            3
+                        </div>
+                        <div class="w-1/2 pl-8">
+                            <img src="https://picsum.photos/seed/blockchain2022/200/150" alt="Blockchain" class="rounded-lg shadow-md">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Future Tech Section -->
+    <section class="py-20">
+        <div class="container mx-auto px-6">
+            <div class="bg-gradient-to-r from-pink-400 to-pink-600 rounded-3xl p-12 text-white">
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <div>
+                        <h2 class="text-4xl font-bold mb-6">The Future is Here</h2>
+                        <p class="text-lg mb-8 opacity-90">
+                            We're already developing next-generation technologies that will redefine what's possible in delivery logistics.
+                        </p>
+                        <ul class="space-y-3">
+                            <li class="flex items-center"><i class="fas fa-rocket mr-3"></i> Quantum computing for ultra-fast optimization</li>
+                            <li class="flex items-center"><i class="fas fa-rocket mr-3"></i> Advanced robotics for automated sorting</li>
+                            <li class="flex items-center"><i class="fas fa-rocket mr-3"></i> 5G-enabled real-time vehicle communication</li>
+                            <li class="flex items-center"><i class="fas fa-rocket mr-3"></i> Sustainable energy solutions for our fleet</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <img src="https://picsum.photos/seed/futuretech/500/400" alt="Future Technology" class="rounded-2xl shadow-2xl">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="gradient-pink py-20">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-4xl font-bold text-white mb-6">Partner with Innovation</h2>
+            <p class="text-xl text-white mb-8">Join businesses that are leveraging our technology to transform their logistics</p>
+            <button class="bg-white text-pink-600 px-8 py-3 rounded-full font-semibold hover:shadow-lg transition">
+                Schedule a Demo
+            </button>
+        </div>
+    </section>
+
+    <!-- Footer (same as home) -->
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center space-x-3 mb-4">
+                        <svg class="w-8 h-8" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="50" cy="50" r="45" fill="#FF69B4"/>
+                            <path d="M30 50 L45 35 L55 45 L70 30" stroke="white" stroke-width="4" fill="none" stroke-linecap="round"/>
+                            <circle cx="45" cy="35" r="3" fill="white"/>
+                            <circle cx="55" cy="45" r="3" fill="white"/>
+                            <circle cx="70" cy="30" r="3" fill="white"/>
+                            <text x="50" y="75" text-anchor="middle" fill="white" font-size="12" font-weight="bold">A&A</text>
+                        </svg>
+                        <span class="text-xl font-bold">AMT Deliveries</span>
+                    </div>
+                    <p class="text-gray-400">Revolutionizing delivery with smart technology.</p>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="services.html" class="hover:text-pink-400 transition">Services</a></li>
+                        <li><a href="technology.html" class="hover:text-pink-400 transition">Technology</a></li>
+                        <li><a href="about.html" class="hover:text-pink-400 transition">About Us</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Contact</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><i class="fas fa-phone mr-2"></i> +27 (065) 123-4567</li>
+                        <li><i class="fas fa-envelope mr-2"></i> info@amtdeliveries.com</li>
+                        <li><i class="fas fa-map-marker-alt mr-2"></i> 123 Tech Street, Johannesburg</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Follow Us</h4>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-pink-400 transition"><i class="fab fa-facebook text-2xl"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-pink-400 transition"><i class="fab fa-twitter text-2xl"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-pink-400 transition"><i class="fab fa-instagram text-2xl"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-pink-400 transition"><i class="fab fa-linkedin text-2xl"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2025 AMT Deliveries. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
